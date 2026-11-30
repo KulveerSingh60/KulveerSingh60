@@ -20,7 +20,7 @@ Welcome to my GitHub! I'm a passionate full-stack web developer with expertise i
 A comprehensive full-stack inventory management solution with user authentication, product tracking, sales management, and analytics dashboard.
 
 **Tech:** PHP | MySQL | HTML5 | CSS3 | JavaScript  
-**Status:** ✅ [Live Demo](https://kulveer-singh.wuaze.com)  
+**Status:** ✅ [Live Demo](https://stockly.rf.gd.com)  
 **Features:** User auth, Real-time inventory, Sales/Purchase tracking, Analytics dashboard
 
 ### 2. 🎨 [Developer Portfolio](https://github.com/KulveerSingh60/portfolio)
